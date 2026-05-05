@@ -1,0 +1,6 @@
+Package: test
+Version: 0.1.0
+Depends: R (>= r81283)
+License: GPL (>= 3)
+MD5sum: 411f63969dc35cd8388e474ed9c2d9f6
+NeedsCompilation: no
